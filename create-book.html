@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create e-Book</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h1>Create e-Book</h1>
+</div>
+
+<div class="form-card">
+  <h2>New e-Book</h2>
+  <form action="php/create_book.php" method="POST" enctype="multipart/form-data">
+    <input type="text" name="title" placeholder="Book Title" required>
+    <input type="text" name="author" placeholder="Author Name" required>
+    <input type="number" name="price" placeholder="Price (RM)" step="0.01">
+    <textarea name="description" placeholder="Book Description"></textarea>
+    <input type="file" name="ebook" required>
+    <button type="submit">Upload e-Book</button>
+  </form>
+</div>
+
+</body>
+</html>
